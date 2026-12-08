@@ -40,6 +40,11 @@ h1 {
   }
 }
 
+html,
+body {
+  min-height: 100%;
+}
+
 body {
   font-family: "Open Sans", 'Montserrat', 'Helvetica Neue' sans-serif;
   line-height: 1.6;
@@ -47,6 +52,13 @@ body {
   color: $text-color;
   margin: 0;
   padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > main {
+  flex: 1 0 auto;
 }
 
 header, footer {
@@ -61,8 +73,9 @@ header {
 
 footer {
   text-align: center;
-  margin-top: 40px;
+  margin-top: 0;
   font-size: 0.9em;
+  flex-shrink: 0;
 }
 
 .container {
