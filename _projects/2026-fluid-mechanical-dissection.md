@@ -3,9 +3,33 @@ layout: project
 title: Fluid-Mechanical Dissection
 description: Fluid Mechanics
 technologies: Dissection, Analysis, Systems
-image: 
+image: assets/images/weed whacker pic.jpg
 ---
 
-This project involved a hands-on fluid-mechanical dissection focused on understanding how a physical system moves fluid and converts energy through mechanical components. By examining the design, operation, and interaction of the parts, the work connected real-world engineering behavior to the fundamental principles of fluid mechanics and machine design.
+For our fluid mechanical dissection project, our group took apart a Tanaka weed wacker to examine its internal components and understand how its two stroke engine operates. We dissected the engine and analyzed how the different components work together to convert combustion energy into mechanical power. We focused on the piston-cylinder assembly, centrifugal clutch, cooling impeller, cooling fins, and flywheel, connecting their functions to fluid mechanics concepts such as compressible flow, conservation of mass, pressure differences, heat transfer, and mechanical energy conversion. I worked alongside Dani Cheng, Carlos Calderos, and Gwen Simon. All four group members participated in dissecting the weed wacker and examining the engine components. Carlos and I worked together on writing the script for the project videos, explaining the engine components and the fluid mechanics involved. Gwen was responsible for creating the CAD sketches of the engine components, while Dani edited the videos.
 
-The analysis centered on how flow, pressure, and mechanical motion work together within the system, highlighting the importance of component geometry, material function, and system-level performance.
+### Project Video 1
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 1.5rem;">
+  <iframe
+    src="https://www.youtube.com/embed/uLQsZzCcWFE"
+    title="Fluid Mechanical Dissection - Project Video 1"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
+### Project Video 2
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 1.5rem;">
+  <iframe
+    src="https://www.youtube.com/embed/dHeqgWriHiY"
+    title="Fluid Mechanical Dissection - Project Video 2"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
