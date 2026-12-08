@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Design Project  
 title_layout: centered-one-line
 description: MAE 3270 Torque Wrench Design Project
-technologies: MATLAB, FUSION 360, ANSYS 
+technologies: ANSYS, FUSION 360, MATLAB 
 image: assets/images/mae 3270 torque wrench pic.png
 cover_width: 600px
 ---
