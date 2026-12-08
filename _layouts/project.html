@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<h1>{{ page.title }}</h1>
+<h1{% if page.title_layout %} class="project-title-{{ page.title_layout }}"{% endif %}>{{ page.title }}</h1>
 
 <p><img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="project-cover-image"{% if page.cover_width %} style="width: {{ page.cover_width }}; margin-left: auto; margin-right: auto;"{% endif %} /></p>
 

@@ -1,6 +1,7 @@
 ---
 layout: project
 title: Exploring a System - Blowing Hot Air  
+title_layout: centered-one-line
 description: MAE 3260 Final Group Work - Exploring a System of Interest Report
 technologies: Analysis, System Dynamics 
 image: assets/images/hot air balloon.jpg
