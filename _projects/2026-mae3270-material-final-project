@@ -5,7 +5,7 @@ title_layout: centered-one-line
 description: MAE 3270 Torque Wrench Design Project
 technologies: MATLAB, FUSION 360, ANSYS 
 image: assets/images/mae 3270 torque wrench pic.png
-cover_width: 500px
+cover_width: 600px
 ---
 
 For my MAE 3270 Torque Wrench Design Project, I designed a 3/8-inch drive torque wrench capable of handling an applied torque of 600 in-lbf. I used hand calculations and ANSYS finite element analysis to evaluate the stresses and deflection of the design and compare the results. I also created a 3D CAD model and technical drawing in Fusion 360 and selected AISI 6150 low-alloy steel based on its strength, fatigue resistance, and fracture toughness. This project helped me apply concepts from mechanics of materials, material selection, and element analysis to a practical engineering design.
@@ -18,7 +18,7 @@ For my MAE 3270 Torque Wrench Design Project, I designed a 3/8-inch drive torque
   Torque Wrench Hand Calculations (PDF)
 </a>
 
-<div style="margin-top: 1.5rem;"></div>
+<div style="margin-top: 1rem;"></div>
 
 <a href="{{ 'assets/TorqueWrenchTest Drawing.pdf' | relative_url }}" target="_blank" rel="noopener">
   Torque Wrench Hand Drawing (PDF)
