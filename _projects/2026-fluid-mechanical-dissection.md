@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Fluid-Mechanical Dissection of Weed Wacker
+title: Weed Wacker Dissection 
 description: Fluid Mechanics
-technologies: Dissection, Analysis, FUSION 360
+technologies: Dissection, FUSION 360
 image: assets/images/weed whacker pic.jpg
 ---
 
