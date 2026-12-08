@@ -126,6 +126,17 @@ footer {
   }
 }
 
+.project-cover-image {
+  display: block;
+  width: 100%;
+  height: 420px;
+  margin: 0 0 25px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
 .profile-image, .project-image {
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
