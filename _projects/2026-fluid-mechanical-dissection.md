@@ -2,11 +2,9 @@
 layout: project
 title: Fluid-Mechanical Dissection
 description: Fluid Mechanics
-technologies: Dissection, Analysis, Systems
+technologies: Dissection, Analysis, FUSION 360
 image: assets/images/weed whacker pic.jpg
 ---
-
-For our fluid mechanical dissection project, our group took apart a Tanaka weed wacker to examine its internal components and understand how its two stroke engine operates. We dissected the engine and analyzed how the different components work together to convert combustion energy into mechanical power. We focused on the piston-cylinder assembly, centrifugal clutch, cooling impeller, cooling fins, and flywheel, connecting their functions to fluid mechanics concepts such as compressible flow, conservation of mass, pressure differences, heat transfer, and mechanical energy conversion. I worked alongside Dani Cheng, Carlos Calderos, and Gwen Simon. All four group members participated in dissecting the weed wacker and examining the engine components. Carlos and I worked together on writing the script for the project videos, explaining the engine components and the fluid mechanics involved. Gwen was responsible for creating the CAD sketches of the engine components, while Dani edited the videos.
 
 ### Project Video 1
 
@@ -33,3 +31,5 @@ For our fluid mechanical dissection project, our group took apart a Tanaka weed 
     allowfullscreen>
   </iframe>
 </div>
+
+For our fluid mechanical dissection project, our group took apart a Tanaka weed wacker to examine its internal components and understand how its two stroke engine operates. We dissected the engine and analyzed how the different components work together to convert combustion energy into mechanical power. We focused on the piston-cylinder assembly, centrifugal clutch, cooling impeller, cooling fins, and flywheel, connecting their functions to fluid mechanics concepts such as compressible flow, conservation of mass, pressure differences, heat transfer, and mechanical energy conversion. I worked alongside Dani Cheng, Carlos Calderos, and Gwen Simon. All four group members participated in dissecting the weed wacker and examining the engine components. Carlos and I worked together on writing the script for the project videos, explaining the engine components and the fluid mechanics involved. Gwen was responsible for creating the CAD sketches of the engine components, while Dani edited the videos.
