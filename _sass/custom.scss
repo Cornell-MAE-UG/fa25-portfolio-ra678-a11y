@@ -128,8 +128,10 @@ footer {
 
 .project-cover-image {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: none;
   margin: 0 0 25px;
   object-fit: contain;
   object-position: center;
