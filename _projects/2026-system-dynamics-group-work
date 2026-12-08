@@ -9,4 +9,5 @@ cover_width: 700px
 
 For the final group work, my group modeled the physics and motion of a hot air balloon. We applied concepts such as buoyancy, Newton's Second Law, ODEs, transfer function, block diagrams, and feedback control to understand how a hot air balloon changes altitude. My main contribution was researching the physics behind the system and deriving the governing equations of motion. We also used MATLAB and SImulink to model the system and analyze how differrent inputs and control methods affect the balloon's altitude.
 
+
 <iframe src="{{ 'assets/mae 3260 system dynamics final group work.pdf' | relative_url }}" width="100%" height="600px" style="border:1px solid #ccc;" title="MAE 3260 Final Group Work: Exploring a System of Interest Report"></iframe>
