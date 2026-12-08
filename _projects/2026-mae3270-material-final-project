@@ -14,11 +14,13 @@ For my MAE 3270 Torque Wrench Design Project, I designed a 3/8-inch drive torque
 
 <iframe src="{{ 'assets/mae 3270 final project final.pdf' | relative_url }}" width="100%" height="600px" style="border:1px solid #ccc;" title="MAE 3270 Final Project Torque Wrench Design"></iframe>
 
+<div style="margin-top: 1rem;"></div>
+
 <a href="{{ 'assets/images/mae_3230_final_hw_torque_wrench_hand_calculations.pdf' | relative_url }}" target="_blank" rel="noopener">
   Torque Wrench Hand Calculations (PDF)
 </a>
 
-<div style="margin-top: 1rem;"></div>
+<div style="margin-top: 0.5rem;"></div>
 
 <a href="{{ 'assets/TorqueWrenchTest Drawing.pdf' | relative_url }}" target="_blank" rel="noopener">
   Torque Wrench Hand Drawing (PDF)
